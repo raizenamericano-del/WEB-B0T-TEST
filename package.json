@@ -1,0 +1,1 @@
+{"name":"vo-premium-web","version":"1.0.0","private":true,"type":"module","engines":{"node":">=20"},"scripts":{"start":"node src/server.js","test":"node --test"},"dependencies":{"baileys":"7.0.0-rc14","dotenv":"16.4.7","express":"4.22.3","pino":"9.6.0","youtube-dl-exec":"3.1.20"}}
